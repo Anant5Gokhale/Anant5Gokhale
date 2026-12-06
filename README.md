@@ -6,8 +6,8 @@
 
 # Hi, I'm Anant 👋
 
-**Graduate student at Rice University** · bioelectronics · electrochemical sensing · neural tissue engineering
-ECE background, with training in quantum physics and computer engineering
+**Graduate student at Rice University** · 
+ECE background, computer engineering
 
 ![Chip design](https://img.shields.io/badge/Chip%20design-SystemVerilog-1f6feb?style=flat-square)
 ![Simulation](https://img.shields.io/badge/Simulation-Questa-2da44e?style=flat-square)
